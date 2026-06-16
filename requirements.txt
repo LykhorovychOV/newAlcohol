@@ -1,4 +1,4 @@
-chromedriver-py==121.0.6167.85
+chromedriver-py>=149.0.7827.115
 dj-database-url>=2.1.0
 Django>=5.0.4
 django-extensions>=3.2.3
